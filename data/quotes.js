@@ -1,6 +1,6 @@
 window.MARKET_QUOTES = {
-  "asOfIST": "21 Dec 2026 15:49",
-  "generatedISO": "2026-12-21T15:49:01.950219+05:30",
+  "asOfIST": "22 Dec 2026 01:22",
+  "generatedISO": "2026-12-22T01:22:37.033954+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
@@ -63,7 +63,7 @@ window.MARKET_QUOTES = {
   "failed": [],
   "nifty": {
     "level": 25562.55,
-    "sma200": 24013.08,
+    "sma200": 24012.68,
     "regimeBull": true
   },
   "regimeBull": true
