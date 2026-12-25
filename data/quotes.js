@@ -1,6 +1,6 @@
 window.MARKET_QUOTES = {
-  "asOfIST": "24 Dec 2026 22:42",
-  "generatedISO": "2026-12-24T22:42:29.146214+05:30",
+  "asOfIST": "25 Dec 2026 15:36",
+  "generatedISO": "2026-12-25T15:36:03.262309+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
