@@ -1,6 +1,6 @@
 window.MARKET_QUOTES = {
-  "asOfIST": "29 Dec 2026 16:11",
-  "generatedISO": "2026-12-29T16:11:04.084017+05:30",
+  "asOfIST": "29 Dec 2026 23:48",
+  "generatedISO": "2026-12-29T23:48:55.900078+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
@@ -32,11 +32,11 @@ window.MARKET_QUOTES = {
       "pctChange": 0.39
     },
     "PERSISTENT": {
-      "price": 6068.0,
+      "price": 6108.0,
       "prevClose": 6108.0,
       "source": "NSE",
       "symbol": "PERSISTENT",
-      "pctChange": -0.65
+      "pctChange": 0.0
     },
     "HAL": {
       "price": 5452.0,
