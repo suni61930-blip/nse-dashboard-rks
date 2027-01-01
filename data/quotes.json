@@ -1,6 +1,6 @@
 {
-  "asOfIST": "01 Jan 2027 16:22",
-  "generatedISO": "2027-01-01T16:22:04.229544+05:30",
+  "asOfIST": "02 Jan 2027 00:13",
+  "generatedISO": "2027-01-02T00:13:25.057788+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
@@ -63,7 +63,7 @@
   "failed": [],
   "nifty": {
     "level": 25275.5,
-    "sma200": 24038.45,
+    "sma200": 24033.38,
     "regimeBull": true
   },
   "regimeBull": true
